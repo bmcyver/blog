@@ -33,8 +33,6 @@ export const NAVIGATION = [
 
 export const SOCIALS: { href: string; label: string; icon: SvgComponent }[] = [
   { href: "https://github.com/bmcyver", label: "GitHub", icon: GitHub },
-  // { href: "https://twitter.com/enscrbe", label: "Twitter", icon: Twitter },
-  { href: "mailto:me@bmcyver.dev", label: "Email", icon: Email },
   { href: "/rss.xml", label: "RSS", icon: RSS },
 ]
 
