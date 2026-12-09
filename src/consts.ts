@@ -26,9 +26,10 @@ export const GISCUS = {
 } as const
 
 export const NAVIGATION = [
-  { href: "/blog", label: "Blog" },
+  { href: "/", label: "About" },
+  { href: "/blog", label: "Posts" },
   // { href: "/projects", label: "Projects" },
-  { href: "/authors", label: "Authors" },
+  // { href: "/authors", label: "Authors" },
 ]
 
 export const SOCIALS: { href: string; label: string; icon: SvgComponent }[] = [
@@ -42,12 +43,12 @@ export const Awards: {
   team: string
   event: string
 }[] = [
-  { year: 2025, place: "2nd", team: "1010110", event: "ELECCON Junior" },
+  { year: 2025, place: "2nd", team: "1010110", event: "ELECCON 고등부" },
   {
     year: 2025,
     place: "3rd",
     team: "2h2u",
-    event: "CCE Junior",
+    event: "CCE 청소년부",
   },
   {
     year: 2025,

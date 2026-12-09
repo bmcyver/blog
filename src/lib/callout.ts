@@ -55,11 +55,11 @@ export const calloutDirective = defineMdastPlugin({
       ctx.setProperty(first, "data", { hName: "summary" })
       ctx.prependChild(first, {
         type: "html",
-        value: `${icon}<span>${title}<span> (`,
+        value: `${icon}<span>${first.children.length ? "" : title}`,
       })
       ctx.appendChild(first, {
         type: "html",
-        value: `)</span></span>${chevron}`,
+        value: `</span>${chevron}`,
       })
     } else {
       const summary = toHtml(
